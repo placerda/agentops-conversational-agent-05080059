@@ -1,0 +1,9 @@
+version: 1
+agent: "support-bot:1"
+dataset: .agentops/data/chat.jsonl
+thresholds:
+  coherence: ">=3"
+  fluency: ">=3"
+  similarity: ">=3"
+  f1_score: ">=0.5"
+  avg_latency_seconds: "<=20"
